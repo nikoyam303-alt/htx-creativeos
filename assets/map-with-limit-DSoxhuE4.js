@@ -1,0 +1,1 @@
+async function i(n,e,l){const a=new Array(n.length);let r=0;async function o(){for(;r<n.length;){const t=r;r+=1,a[t]=await l(n[t],t)}}return await Promise.all(Array.from({length:Math.min(e,n.length)},o)),a}export{i as m};

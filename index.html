@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN" data-v4-theme="light">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-A5wHXfX6DSmdh6raDtC9QvJZLeprB6bjdAxqH0OAB2o=&#39;; style-src &#39;self&#39; &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://raw.githubusercontent.com/nikoyam303-alt/htx-creativeos/main/assets/illustrations/l2-community/ data: blob: https://www.google-analytics.com https://www.googletagmanager.com; font-src &#39;self&#39; data:; connect-src &#39;self&#39; https://api.github.com/repos/nikoyam303-alt/htx-creativeos/contents/assets/illustrations/l2-community https://raw.githubusercontent.com/nikoyam303-alt/htx-creativeos/main/assets/illustrations/l2-community/ https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://www.googletagmanager.com; worker-src blob: &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="ga-measurement-id" content="G-LDRM9CDWLV" />
+    <title>HTX 创意工具中心-new</title>
+    <link rel="icon" type="image/png" href="./favicon.ico" />
+    <script>
+      // Analytics: never include user-entered copy or uploaded image contents in events.
+      (function initializeAnalytics(){
+        const measurementId=document.querySelector('meta[name="ga-measurement-id"]')?.content.trim()||'';
+        window.dataLayer=window.dataLayer||[];
+        window.gtag=window.gtag||function(){dataLayer.push(arguments)};
+        if(/^G-[A-Z0-9]+$/i.test(measurementId)){
+          const script=document.createElement('script');
+          script.async=true;
+          script.src=`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
+          document.head.appendChild(script);
+          gtag('js',new Date());
+          gtag('config',measurementId,{send_page_view:true});
+        }
+        window.htxTrack=function(eventName,parameters){
+          if(!/^[a-z][a-z0-9_]{1,39}$/.test(eventName))return;
+          if(/^G-[A-Z0-9]+$/i.test(measurementId))gtag('event',eventName,parameters||{});
+        };
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-EeYioDP1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DSB_xSyj.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
