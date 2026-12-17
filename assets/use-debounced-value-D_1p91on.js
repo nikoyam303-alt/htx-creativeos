@@ -1,0 +1,1 @@
+import{r as s}from"./index-PXyu_Pob.js";const c=200;function i(t,r){const[e,o]=s.useState(t);return s.useEffect(()=>{if(e===t)return;const n=setTimeout(()=>o(t),r);return()=>clearTimeout(n)},[t,r,e]),e}export{c as P,i as u};
