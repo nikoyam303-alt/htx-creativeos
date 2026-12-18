@@ -1,0 +1,1 @@
+import{_ as i}from"./index-CURsUYRa.js";async function r(){return(await i(()=>import("./jszip.min-D6lIi_ay.js").then(t=>t.j),[],import.meta.url)).default}async function c(e){const t=await r(),n=new t;for(const o of e){const a=o.dataUrl.split(",")[1];n.file(o.name,a,{base64:!0})}return n.generateAsync({type:"blob"})}export{c as createZipWithPngs};
