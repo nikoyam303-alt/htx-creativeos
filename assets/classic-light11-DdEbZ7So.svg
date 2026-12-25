@@ -1,0 +1,45 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M111.137 210.424H107.036M214.167 106.788V102.758M97.6623 210.424H89.4603M80.0866 210.424H75.9856C75.3161 210.424 74.7734 209.882 74.7734 209.212V205.217M74.7734 196.086V188.096M74.7734 178.965V170.975M74.7734 161.843V153.854M74.7734 144.722V136.732M74.7734 127.601V119.611M74.7734 110.48V102.49M74.7734 93.3586V85.3687M74.7734 76.2374V72.2424C74.7734 71.573 75.3161 71.0303 75.9856 71.0303H79.9805M89.1118 71.0303H97.1017M106.233 71.0303H114.223M123.354 71.0303H131.344M140.475 71.0303H148.465M157.597 71.0303H165.587M174.718 71.0303H182.708M191.839 71.0303H199.829M208.96 71.0303H212.955C213.625 71.0303 214.167 71.573 214.167 72.2424V76.2727M214.167 85.4848V93.5454" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<mask id="mask0_12466_908" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="109" y="106" width="107" height="106">
+<rect x="109.924" y="106.182" width="105.455" height="105.455" rx="1.21212" fill="#D9D9D9"/>
+<mask id="stroke0_12466_908" fill="white">
+<path d="M109.924 107.394C109.924 106.724 110.467 106.182 111.136 106.182H214.166C214.836 106.182 215.378 106.724 215.378 107.394V210.424C215.378 211.094 214.836 211.636 214.166 211.636H111.136C110.467 211.636 109.924 211.093 109.924 210.424V107.394Z"/>
+</mask>
+<rect x="109.924" y="106.182" width="105.455" height="105.455" rx="1.21212" stroke-width="8" stroke="black" mask="url(#stroke0_12466_908)"/>
+</mask>
+<g mask="url(#mask0_12466_908)">
+<path opacity="0.6" d="M194.772 200.728H112.348" stroke-width="4" stroke="black"/>
+<path opacity="0.4" d="M194.772 188.606H112.348" stroke-width="4" stroke="black"/>
+<path opacity="0.2" d="M189.923 176.484H112.348" stroke-width="4" stroke="black"/>
+<path d="M177.802 164.363H112.348" stroke-width="4" stroke="black"/>
+<path d="M133.359 144.859L145.737 132.042L238.721 221.835L226.343 234.653L133.359 144.859Z" fill="black" stroke-width="4" stroke="black"/>
+<mask id="stroke1_12466_908" fill="white">
+<path d="M109.924 107.394C109.924 106.724 110.467 106.182 111.136 106.182H214.166C214.836 106.182 215.378 106.724 215.378 107.394V210.424C215.378 211.094 214.836 211.636 214.166 211.636H111.136C110.467 211.636 109.924 211.093 109.924 210.424V107.394Z"/>
+</mask>
+<rect x="109.924" y="106.182" width="105.455" height="105.455" rx="1.21212" stroke-width="8" stroke="black" mask="url(#stroke1_12466_908)"/>
+</g>
+<circle cx="107.5" cy="112.242" r="67.8788" fill="white" stroke-width="4" stroke="black"/>
+<g filter="url(#filter0_fg_12466_908)">
+<circle cx="107.501" cy="112.243" r="54.5455" fill="url(#paint0_linear_12466_908)"/>
+</g>
+<path d="M51.1504 180.121C51.1504 186.495 56.2935 191.669 62.6641 191.739C56.2935 191.809 51.1504 196.984 51.1504 203.358V203.361H51.1494V203.358C51.1494 196.991 46.0176 191.821 39.6562 191.74C46.0176 191.66 51.1494 186.489 51.1494 180.121H51.1504Z" fill="black"/>
+<path d="M76.4961 81.917H140.641" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M109.484 81.917V149.728" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<path d="M142.477 106.663C142.477 111.218 127.297 114.911 108.571 114.911C89.846 114.911 74.666 111.218 74.666 106.663C74.666 102.108 89.846 98.416 108.571 98.416C127.297 98.416 142.477 102.108 142.477 106.663Z" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<defs>
+<filter id="filter0_fg_12466_908" x="35.9854" y="40.7276" width="143.031" height="143.03" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="8.48485" result="effect1_foregroundBlur_12466_908"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.82499998807907104 0.82499998807907104" numOctaves="3" seed="5235" />
+<feDisplacementMap in="effect1_foregroundBlur_12466_908" scale="9.6969699859619141" xChannelSelector="R" yChannelSelector="G" result="displacedImage" width="100%" height="100%" />
+<feMerge result="effect2_texture_12466_908">
+<feMergeNode in="displacedImage"/>
+</feMerge>
+</filter>
+<linearGradient id="paint0_linear_12466_908" x1="25.4512" y1="119.87" x2="177.804" y2="119.87" gradientUnits="userSpaceOnUse">
+<stop offset="0.156761" stop-color="white" stop-opacity="0"/>
+<stop offset="0.919949" stop-color="#64A3FF"/>
+</linearGradient>
+</defs>
+</svg>
